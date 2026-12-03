@@ -16,6 +16,6 @@ function closenmenu(){
   sidemenu.style.right="-200px";
 }
 function openpage() {
-  window.location.href = "913e9d17-ee26-43ac-9433-effe6e1e8d6a.jpeg";
+  window.location.href = "WhatsApp Image 2026-12-01 at 7.00.32 PM.jpeg";
 }
 
