@@ -1,7 +1,7 @@
 console.log("hello");
 function downloadResume() {
   const link = document.createElement('a');
-  link.href = 'Parth_Patel_Resume.pdf'; 
+  link.href = 'Parth_Patel_Resume (1).pdf_20261204_073920_0000.pdf'; 
   link.download = ''; 
   document.body.appendChild(link);
   link.click();
