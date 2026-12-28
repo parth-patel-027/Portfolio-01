@@ -19,5 +19,5 @@ function openpage() {
   window.location.href = "WhatsApp Image 2026-12-01 at 7.00.32 PM.jpeg";
 }
  function openPythonCertificate() {
-  window.open('Internship_Parth Patel_20261228111915 PYTHON SQL.pdf', '_blank');
+  window.open('Internship_Parth Patel_20261228111915 PYTHON SQL.pdf');
 }
