@@ -18,4 +18,6 @@ function closenmenu(){
 function openpage() {
   window.location.href = "WhatsApp Image 2026-12-01 at 7.00.32 PM.jpeg";
 }
-
+ function openPythonCertificate() {
+  window.open('', '_blank');
+}
